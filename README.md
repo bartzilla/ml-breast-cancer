@@ -1,11 +1,5 @@
 # Breast Cancer Wisconsin Diagnostic — ML Classification Project
 
-**Module:** OCOM5200M Machine Learning (Assessment 2)
-**Student ID:** 202031023
-**Submission deadline:** 26 October 2026, 14:00 (London)
-
----
-
 ## Overview
 
 This project compares two supervised classification techniques — **Logistic Regression** and an **RBF-kernel Support Vector Machine (SVM)** — on the [Breast Cancer Wisconsin (Diagnostic) dataset](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic) from UCI. The goal is to classify breast tumours as **malignant** (positive class) or **benign** using 30 numeric predictors derived from digitized images of fine needle aspirates.
